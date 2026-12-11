@@ -1,5 +1,5 @@
 {
-  "nonce": 246,
-  "bumpedAt": "2026-12-10T17:33:30.651Z",
+  "nonce": 247,
+  "bumpedAt": "2026-12-11T18:55:09.929Z",
   "note": "Incremented by scripts/bump-nonce.mjs (and the manual GitHub Action) to force a fresh DOM/seed rotation without waiting for the 3am UTC boundary."
 }
